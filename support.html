@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>BetElite - Support</title>
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body class="bg-bg-dark text-white font-sans page-transition pb-24">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-40 bg-bg-dark/80 backdrop-blur-lg border-b border-white/10 px-4 py-3 flex items-center gap-4">
+        <a href="profile.html" class="p-2 -ml-2 rounded-full hover:bg-white/5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+        </a>
+        <h1 class="font-display font-bold text-lg uppercase tracking-tight">Support Centre</h1>
+    </header>
+
+    <main class="p-4 space-y-6">
+        <!-- Support Hero -->
+        <div class="glass-card p-6 text-center space-y-4">
+            <div class="w-16 h-16 rounded-3xl bg-brand-green/20 mx-auto flex items-center justify-center border border-brand-green/30">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#00FF88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+            </div>
+            <div>
+                <h2 class="text-xl font-display font-bold">How can we help?</h2>
+                <p class="text-xs text-white/40 mt-1">Our support team is available 24/7 via Telegram.</p>
+            </div>
+            <button class="w-full bg-brand-green text-black py-4 rounded-2xl font-black text-xs uppercase shadow-xl flex items-center justify-center gap-3 neon-glow-green">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+                Chat with Support Bot
+            </button>
+        </div>
+
+        <!-- FAQ -->
+        <section class="space-y-4">
+            <h3 class="text-[10px] font-black uppercase text-white/40 tracking-[0.2em] px-2">Common Questions</h3>
+            <div class="space-y-2">
+                <details class="glass-card group" open>
+                    <summary class="p-4 flex items-center justify-between cursor-pointer list-none">
+                        <span class="text-sm font-bold">How do I withdraw earnings?</span>
+                        <svg class="w-4 h-4 transition-transform group-open:rotate-180" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                    </summary>
+                    <div class="px-4 pb-4 text-xs text-white/60 leading-relaxed">
+                        Go to your Profile, click on Wallet, and select Withdraw. We support major cryptocurrencies (USDT, TON, BTC) and local bank transfers for specific regions.
+                    </div>
+                </details>
+
+                <details class="glass-card group">
+                    <summary class="p-4 flex items-center justify-between cursor-pointer list-none">
+                        <span class="text-sm font-bold">What is VIP Elite access?</span>
+                        <svg class="w-4 h-4 transition-transform group-open:rotate-180" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                    </summary>
+                    <div class="px-4 pb-4 text-xs text-white/60 leading-relaxed">
+                        VIP Elite gives you access to fixed match predictions with over 98% accuracy, sourced from premium leaking channels.
+                    </div>
+                </details>
+
+                <details class="glass-card group">
+                    <summary class="p-4 flex items-center justify-between cursor-pointer list-none">
+                        <span class="text-sm font-bold">Are predictions guaranteed?</span>
+                        <svg class="w-4 h-4 transition-transform group-open:rotate-180" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+                    </summary>
+                    <div class="px-4 pb-4 text-xs text-white/60 leading-relaxed">
+                        No sport prediction is 100% guaranteed, but our analysis uses deep data, team news, and historical performance to provide the highest possible probability.
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <!-- Socials -->
+        <div class="flex justify-center gap-6 pt-4 opacity-40">
+            <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a>
+            <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>
+        </div>
+    </main>
+
+    <!-- Scripts -->
+    <script src="assets/js/theme.js"></script>
+    <script src="assets/js/telegram.js"></script>
+    <script src="assets/js/predictions.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

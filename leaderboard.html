@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>BetElite - Leaderboard</title>
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body class="bg-bg-dark text-white font-sans page-transition pb-24">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-40 bg-bg-dark/80 backdrop-blur-lg border-b border-white/10 px-4 py-3 flex items-center gap-4">
+        <a href="profile.html" class="p-2 -ml-2 rounded-full hover:bg-white/5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+        </a>
+        <h1 class="font-display font-bold text-lg uppercase tracking-tight">Global Leaderboard</h1>
+    </header>
+
+    <main class="p-4 space-y-6">
+        <!-- Top 3 Podium -->
+        <section class="flex items-end justify-center gap-4 pt-8 pb-4 h-48">
+            <!-- 2nd -->
+            <div class="flex flex-col items-center gap-2">
+                <div class="relative">
+                    <img src="https://i.pravatar.cc/100?u=a" class="w-12 h-12 rounded-full border-2 border-white/20">
+                    <div class="absolute -top-2 -right-2 bg-white/20 text-[8px] font-black w-5 h-5 rounded-full flex items-center justify-center">2</div>
+                </div>
+                <div class="h-16 w-16 bg-white/5 rounded-t-xl border-x border-t border-white/10 flex flex-col items-center justify-center">
+                    <span class="text-[9px] font-bold">@UserA</span>
+                    <span class="text-xs font-black text-white/60">88%</span>
+                </div>
+            </div>
+            <!-- 1st -->
+            <div class="flex flex-col items-center gap-2">
+                <div class="relative">
+                    <img src="https://i.pravatar.cc/100?u=b" class="w-16 h-16 rounded-full border-4 border-brand-gold shadow-[0_0_20px_#FFD700]">
+                    <div class="absolute -top-3 -right-3 bg-brand-gold text-black text-[10px] font-black w-7 h-7 rounded-full flex items-center justify-center border-4 border-bg-dark">1</div>
+                    <div class="absolute -top-8 left-1/2 -translate-x-1/2">👑</div>
+                </div>
+                <div class="h-24 w-20 bg-brand-gold/10 rounded-t-xl border-x border-t border-brand-gold/30 flex flex-col items-center justify-center">
+                    <span class="text-[10px] font-bold text-brand-gold">@EliteKing</span>
+                    <span class="text-sm font-black text-brand-gold">94%</span>
+                </div>
+            </div>
+            <!-- 3rd -->
+            <div class="flex flex-col items-center gap-2">
+                <div class="relative">
+                    <img src="https://i.pravatar.cc/100?u=c" class="w-12 h-12 rounded-full border-2 border-brand-orange/40">
+                    <div class="absolute -top-2 -right-2 bg-brand-orange text-black text-[8px] font-black w-5 h-5 rounded-full flex items-center justify-center">3</div>
+                </div>
+                <div class="h-12 w-16 bg-white/5 rounded-t-xl border-x border-t border-white/10 flex flex-col items-center justify-center">
+                    <span class="text-[9px] font-bold">@UserC</span>
+                    <span class="text-xs font-black text-white/60">85%</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rank List -->
+        <section class="space-y-2">
+            <div class="flex items-center justify-between px-4 text-[10px] font-black uppercase text-white/40 tracking-widest mb-4">
+                <span>Rank / User</span>
+                <span>Wins / Accuracy</span>
+            </div>
+            
+            <div class="space-y-2">
+                <!-- Row 1 -->
+                <div class="glass-card p-4 flex items-center justify-between">
+                    <div class="flex items-center gap-4">
+                        <span class="text-xs font-black text-white/40 w-4">4</span>
+                        <img src="https://i.pravatar.cc/100?u=4" class="w-10 h-10 rounded-full border border-white/10">
+                        <div>
+                            <p class="font-bold text-sm">PredictionMaster</p>
+                            <p class="text-[10px] text-brand-green font-bold uppercase">Pro Tier</p>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <p class="font-display font-black">154 Wins</p>
+                        <p class="text-[10px] text-white/40 font-bold uppercase">82% ACC</p>
+                    </div>
+                </div>
+
+                <!-- Row 2 -->
+                <div class="glass-card p-4 flex items-center justify-between">
+                    <div class="flex items-center gap-4">
+                        <span class="text-xs font-black text-white/40 w-4">5</span>
+                        <img src="https://i.pravatar.cc/100?u=5" class="w-10 h-10 rounded-full border border-white/10">
+                        <div>
+                            <p class="font-bold text-sm">JackpotSniper</p>
+                            <p class="text-[10px] text-white/40 font-bold uppercase">Elite VIP</p>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <p class="font-display font-black">142 Wins</p>
+                        <p class="text-[10px] text-white/40 font-bold uppercase">79% ACC</p>
+                    </div>
+                </div>
+
+                <!-- Your Rank -->
+                <div class="mt-8 p-[1px] rounded-2xl bg-gradient-to-r from-brand-green to-brand-blue shadow-lg">
+                    <div class="bg-bg-dark rounded-2xl p-4 flex items-center justify-between">
+                        <div class="flex items-center gap-4">
+                            <span class="text-xs font-black text-brand-green w-4">98</span>
+                            <img src="https://ui-avatars.com/api/?name=You&background=00FF88&color=000" class="user-avatar w-10 h-10 rounded-full border border-brand-green/30">
+                            <div>
+                                <p class="font-bold text-sm user-name">You</p>
+                                <p class="text-[10px] text-brand-green font-bold uppercase">Ascending</p>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <p class="font-display font-black text-brand-green">12 Wins</p>
+                            <p class="text-[10px] text-white/40 font-bold uppercase">Next: 104+ Rank</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Scripts -->
+    <script src="assets/js/theme.js"></script>
+    <script src="assets/js/telegram.js"></script>
+    <script src="assets/js/predictions.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

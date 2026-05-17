@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>BetElite - Login</title>
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body class="bg-bg-dark text-white font-sans page-transition h-screen overflow-hidden">
+
+    <!-- Background Decoration -->
+    <div class="fixed inset-0 overflow-hidden -z-10">
+        <div class="absolute top-[-10%] right-[-10%] w-[50%] h-[50%] bg-brand-green/10 blur-[100px] rounded-full"></div>
+        <div class="absolute bottom-[-10%] left-[-10%] w-[50%] h-[50%] bg-brand-blue/10 blur-[100px] rounded-full"></div>
+    </div>
+
+    <main class="h-full flex flex-col items-center justify-center p-8 gap-12">
+        <!-- Logo -->
+        <div class="text-center space-y-2">
+            <div class="w-20 h-20 rounded-3xl bg-brand-green/20 mx-auto flex items-center justify-center border border-brand-green/30 shadow-[0_0_30px_rgba(0,255,136,0.2)]">
+                <span class="text-brand-green font-display font-black text-4xl">B</span>
+            </div>
+            <h1 class="text-3xl font-display font-black uppercase tracking-tight">Bet<span class="text-brand-green">Elite</span></h1>
+            <p class="text-[10px] text-white/40 uppercase font-black tracking-[0.3em] leading-loose">Access Premium Predictions</p>
+        </div>
+
+        <!-- Auth Actions -->
+        <div class="w-full space-y-4">
+            <button onclick="window.location.href='index.html'" class="w-full bg-brand-green text-black py-4 rounded-2xl font-black text-xs uppercase shadow-xl flex items-center justify-center gap-3 neon-glow-green active:scale-95 transition-transform">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+                Continue with Telegram
+            </button>
+            
+            <div class="flex items-center gap-4 py-2">
+                <div class="h-[1px] flex-1 bg-white/5"></div>
+                <span class="text-[10px] font-black text-white/20 uppercase">OR</span>
+                <div class="h-[1px] flex-1 bg-white/5"></div>
+            </div>
+
+            <div class="space-y-3">
+                <div class="glass-card flex items-center px-4 overflow-hidden border-white/5">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-white/20"><path d="M22 17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v10z"/><path d="m22 7-10 7L2 7"/></svg>
+                    <input type="email" placeholder="Email Address" class="w-full bg-transparent border-none py-4 px-4 text-sm focus:ring-0 placeholder:text-white/20">
+                </div>
+                <button onclick="window.location.href='index.html'" class="w-full bg-white/5 border border-white/10 text-white py-4 rounded-2xl font-black text-xs uppercase hover:bg-white/10 transition-colors">
+                    Login with Email
+                </button>
+            </div>
+        </div>
+
+        <p class="text-[10px] text-white/20 text-center uppercase font-black tracking-widest leading-loose">
+            New user? <a href="register.html" class="text-brand-green">Create Account</a><br>
+            By logging in, you agree to our <span class="underline">Terms</span>
+        </p>
+    </main>
+
+    <!-- Scripts -->
+    <script src="assets/js/theme.js"></script>
+    <script src="assets/js/telegram.js"></script>
+    <script src="assets/js/predictions.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

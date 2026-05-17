@@ -1,0 +1,6 @@
+{
+  "name": "BetElite - Premium Sports Prediction",
+  "description": "Full-featured sports prediction and betting analytics Telegram Mini App with VIP features, live scores, and referral systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

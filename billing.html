@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>BetElite - Billing</title>
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body class="bg-bg-dark text-white font-sans page-transition pb-24">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-40 bg-bg-dark/80 backdrop-blur-lg border-b border-white/10 px-4 py-3 flex items-center gap-4">
+        <a href="profile.html" class="p-2 -ml-2 rounded-full hover:bg-white/5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+        </a>
+        <h1 class="font-display font-bold text-lg uppercase tracking-tight">Wallet & Billing</h1>
+    </header>
+
+    <main class="p-4 space-y-6">
+        <!-- Balance Card -->
+        <div class="glass-card p-6 bg-gradient-to-br from-brand-green/20 via-brand-green/5 to-transparent text-center space-y-2 border-brand-green/30">
+            <p class="text-[10px] font-black uppercase text-brand-green tracking-[0.2em]">Available Balance</p>
+            <h2 class="text-4xl font-display font-black wallet-balance">$0.00</h2>
+            <div class="flex justify-center gap-2 pt-4">
+                <button class="bg-brand-green text-black px-6 py-2 rounded-xl font-black text-xs uppercase shadow-lg">Deposit</button>
+                <button class="bg-white/10 text-white px-6 py-2 rounded-xl font-black text-xs uppercase border border-white/10">Withdraw</button>
+            </div>
+        </div>
+
+        <!-- Payment Methods -->
+        <section class="space-y-4">
+            <h3 class="text-[10px] font-black uppercase text-white/40 tracking-[0.2em] px-2">Payment Methods</h3>
+            <div class="space-y-2">
+                <div class="glass-card p-4 flex items-center justify-between">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00FF88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11.762 20.79c.042.01.076.01.12 0l7.5-3c.45-.18.74-.62.74-1.11V7.5a1.2 1.2 0 0 0-.74-1.11l-7.5-3a.42.42 0 0 0-.25 0l-7.5 3c-.45.18-.74.62-.74 1.11v9.18c0 .49.29.93.74 1.11z"/><path d="M12 22.08V12"/><path d="m12 12 8.54-3.42"/><path d="m12 12-8.54-3.42"/><path d="m20.24 17.5-7.5 3"/><path d="m11.26 20.5-7.5-3"/></svg>
+                        </div>
+                        <div>
+                            <p class="font-bold text-sm">Crypto Wallet</p>
+                            <p class="text-[10px] text-white/40">USDT, BTC, TON, SOL</p>
+                        </div>
+                    </div>
+                    <button class="text-brand-green text-[10px] font-black uppercase px-3 py-1 bg-brand-green/10 rounded-lg">Manage</button>
+                </div>
+                <div class="glass-card p-4 flex items-center justify-between opacity-50">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+                        </div>
+                        <div>
+                            <p class="font-bold text-sm">Bank Transfer</p>
+                            <p class="text-[10px] text-white/40 italic">Coming Soon</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Transaction History -->
+        <section class="space-y-4">
+            <div class="flex items-center justify-between px-2">
+                <h3 class="text-[10px] font-black uppercase text-white/40 tracking-[0.2em]">Transaction History</h3>
+                <button class="text-[10px] text-white/40 uppercase font-bold">Filter</button>
+            </div>
+            <div class="space-y-2">
+                <!-- Transaction 1 -->
+                <div class="glass-card p-4 flex items-center justify-between">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-brand-green/10 flex items-center justify-center text-brand-green">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+                        </div>
+                        <div>
+                            <p class="font-bold text-sm underline decoration-white/10 decoration-dotted">Crypto Deposit</p>
+                            <p class="text-[10px] text-white/40">May 17, 09:44</p>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <p class="font-display font-black text-brand-green">+$500.00</p>
+                        <p class="text-[8px] text-brand-green bg-brand-green/10 px-1.5 py-0.5 rounded uppercase font-black">Success</p>
+                    </div>
+                </div>
+
+                <!-- Transaction 2 -->
+                <div class="glass-card p-4 flex items-center justify-between">
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 rounded-full bg-brand-red/10 flex items-center justify-center text-brand-red">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+                        </div>
+                        <div>
+                            <p class="font-bold text-sm underline decoration-white/10 decoration-dotted">VIP Monthly Elite</p>
+                            <p class="text-[10px] text-white/40">May 12, 14:20</p>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <p class="font-display font-black text-white">-$49.00</p>
+                        <p class="text-[8px] text-white/40 uppercase font-black">Subscription</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Bottom Nav -->
+    <nav class="fixed bottom-0 left-0 right-0 z-50 glass-nav px-6 py-3 flex items-center justify-between pb-safe">
+        <a href="index.html" class="flex flex-col items-center gap-1 text-white/40">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            <span class="text-[10px] font-bold uppercase tracking-tighter">Home</span>
+        </a>
+        <a href="today.html" class="flex flex-col items-center gap-1 text-white/40">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            <span class="text-[10px] font-bold uppercase tracking-tighter">Today</span>
+        </a>
+        <a href="live.html" class="flex flex-col items-center gap-1 text-white/40">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z"/><path d="M12 8v4l2 2"/></svg>
+            <span class="text-[10px] font-bold uppercase tracking-tighter">Live</span>
+        </a>
+        <a href="vip.html" class="flex flex-col items-center gap-1 text-white/40">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m2 4 3 12h14l3-12-6 7-4-7-4 7-6-7zm3 16h14"/></svg>
+            <span class="text-[10px] font-bold uppercase tracking-tighter">VIP</span>
+        </a>
+        <a href="profile.html" class="flex flex-col items-center gap-1 text-brand-green">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <span class="text-[10px] font-bold uppercase tracking-tighter">Profile</span>
+        </a>
+    </nav>
+
+    <!-- Scripts -->
+    <script src="assets/js/theme.js"></script>
+    <script src="assets/js/telegram.js"></script>
+    <script src="assets/js/predictions.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>BetElite - Today Predictions</title>
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body class="bg-bg-dark text-white font-sans page-transition pb-24">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-40 bg-bg-dark/80 backdrop-blur-lg border-b border-white/10 px-4 py-3 flex items-center gap-4">
+        <a href="index.html" class="p-2 -ml-2 rounded-full hover:bg-white/5">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+        </a>
+        <h1 class="font-display font-bold text-lg uppercase tracking-tight">Today Predictions</h1>
+    </header>
+
+    <!-- Filters -->
+    <section class="p-4 space-y-4">
+        <div class="flex gap-2 overflow-x-auto hide-scrollbar">
+            <button class="bg-brand-green text-black px-4 py-2 rounded-full text-xs font-bold whitespace-nowrap">⚽ Football</button>
+            <button class="bg-white/5 border border-white/10 px-4 py-2 rounded-full text-xs font-bold whitespace-nowrap">🏀 Basketball</button>
+            <button class="bg-white/5 border border-white/10 px-4 py-2 rounded-full text-xs font-bold whitespace-nowrap">🎾 Tennis</button>
+            <button class="bg-white/5 border border-white/10 px-4 py-2 rounded-full text-xs font-bold whitespace-nowrap">🎮 eSports</button>
+        </div>
+        
+        <div class="grid grid-cols-2 gap-2">
+            <div class="glass-card p-3 flex items-center justify-between">
+                <span class="text-[10px] font-black uppercase text-white/50">Market</span>
+                <select class="bg-transparent border-none text-xs font-bold focus:ring-0">
+                    <option>1X2 Full Time</option>
+                    <option>Over/Under</option>
+                    <option>BTTS</option>
+                </select>
+            </div>
+            <div class="glass-card p-3 flex items-center justify-between">
+                <span class="text-[10px] font-black uppercase text-white/50">Sort By</span>
+                <select class="bg-transparent border-none text-xs font-bold focus:ring-0">
+                    <option>Confidence</option>
+                    <option>Timing</option>
+                    <option>Odds</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prediction List -->
+    <section class="px-4 space-y-3" id="predictions-container">
+        <!-- Reusable Prediction Card -->
+        <div class="glass-card p-4 space-y-4">
+            <div class="flex items-center justify-between text-[10px] font-black uppercase tracking-widest text-white/40">
+                <span class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-brand-green"></span> Premier League</span>
+                <span>Kickoff 18:30</span>
+            </div>
+            <div class="flex items-center justify-between px-2">
+                <div class="flex flex-col items-center gap-2 w-[40%]">
+                    <div class="w-14 h-14 rounded-full bg-white/5 flex items-center justify-center text-3xl shadow-inner border border-white/5">🏴󠁧󠁢󠁥󠁮󠁧󠁿</div>
+                    <span class="text-xs font-bold text-center">Liverpool</span>
+                </div>
+                <div class="flex flex-col items-center gap-1">
+                    <span class="text-brand-green bg-brand-green/10 text-[9px] font-bold px-2 py-0.5 rounded uppercase">Win 82%</span>
+                    <span class="text-2xl font-black text-white/10 italic">VS</span>
+                </div>
+                <div class="flex flex-col items-center gap-2 w-[40%]">
+                    <div class="w-14 h-14 rounded-full bg-white/5 flex items-center justify-center text-3xl shadow-inner border border-white/5">🏴󠁧󠁢󠁥󠁮󠁧󠁿</div>
+                    <span class="text-xs font-bold text-center">Nottm Forest</span>
+                </div>
+            </div>
+            <div class="bg-white/5 rounded-xl p-3 flex items-center justify-between border border-white/5">
+                <div>
+                    <span class="block text-[8px] text-white/40 uppercase font-black">Bet on</span>
+                    <span class="text-sm font-bold text-brand-green">Home Win (Liverpool)</span>
+                </div>
+                <div class="flex items-center gap-3">
+                    <div class="text-right">
+                        <span class="block text-[8px] text-white/40 uppercase font-black">Odds</span>
+                        <span class="text-sm font-bold">1.45</span>
+                    </div>
+                    <button class="bg-brand-green text-black px-4 py-2 rounded-lg font-black text-xs uppercase shadow-lg neon-glow-green">Stake</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Another Prediction -->
+        <div class="glass-card p-4 space-y-4">
+            <div class="flex items-center justify-between text-[10px] font-black uppercase tracking-widest text-white/40">
+                <span class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-brand-green"></span> Serie A</span>
+                <span>Kickoff 20:45</span>
+            </div>
+            <div class="flex items-center justify-between px-2">
+                <div class="flex flex-col items-center gap-2 w-[40%]">
+                    <div class="w-14 h-14 rounded-full bg-white/5 flex items-center justify-center text-3xl shadow-inner border border-white/5">🇮🇹</div>
+                    <span class="text-xs font-bold text-center">Juventus</span>
+                </div>
+                <div class="flex flex-col items-center gap-1">
+                    <span class="text-brand-green bg-brand-green/10 text-[9px] font-bold px-2 py-0.5 rounded uppercase">Win 74%</span>
+                    <span class="text-2xl font-black text-white/10 italic">VS</span>
+                </div>
+                <div class="flex flex-col items-center gap-2 w-[40%]">
+                    <div class="w-14 h-14 rounded-full bg-white/5 flex items-center justify-center text-3xl shadow-inner border border-white/5">🇮🇹</div>
+                    <span class="text-xs font-bold text-center">Inter Milan</span>
+                </div>
+            </div>
+            <div class="bg-white/5 rounded-xl p-3 flex items-center justify-between border border-white/5">
+                <div>
+                    <span class="block text-[8px] text-white/40 uppercase font-black">Bet on</span>
+                    <span class="text-sm font-bold text-brand-orange">Both Teams To Score</span>
+                </div>
+                <div class="flex items-center gap-3">
+                    <div class="text-right">
+                        <span class="block text-[8px] text-white/40 uppercase font-black">Odds</span>
+                        <span class="text-sm font-bold">1.95</span>
+                    </div>
+                    <button class="bg-white/10 text-white px-4 py-2 rounded-lg font-black text-xs uppercase border border-white/10">Stake</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom Navigation -->
+    <nav class="fixed bottom-0 left-0 right-0 z-50 glass-nav px-6 py-3 flex items-center justify-between pb-safe">
+        <a href="index.html" class="flex flex-col items-center gap-1 text-white/40">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            <span class="text-[10px] font-bold uppercase tracking-tighter">Home</span>
+        </a>
+        <a href="today.html" class="flex flex-col items-center gap-1 text-brand-green">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            <span class="text-[10px] font-bold uppercase tracking-tighter">Today</span>
+        </a>
+        <a href="live.html" class="flex flex-col items-center gap-1 text-white/40 hover:text-white">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z"/><path d="M12 8v4l2 2"/></svg>
+            <span class="text-[10px] font-bold uppercase tracking-tighter">Live</span>
+        </a>
+        <a href="vip.html" class="flex flex-col items-center gap-1 text-white/40 hover:text-brand-gold">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m2 4 3 12h14l3-12-6 7-4-7-4 7-6-7zm3 16h14"/></svg>
+            <span class="text-[10px] font-bold uppercase tracking-tighter">VIP</span>
+        </a>
+        <a href="profile.html" class="flex flex-col items-center gap-1 text-white/40 hover:text-white">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <span class="text-[10px] font-bold uppercase tracking-tighter">Profile</span>
+        </a>
+    </nav>
+
+    <!-- Scripts -->
+    <script src="assets/js/theme.js"></script>
+    <script src="assets/js/telegram.js"></script>
+    <script src="assets/js/predictions.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
